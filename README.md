@@ -96,6 +96,7 @@
 - [Deep Learning for Computer Vision](https://www.coursera.org/specializations/deep-learning) - Part of Andrew Ng’s deep learning specialization on Coursera.
 - [PyImageSearch](https://www.pyimagesearch.com/) - A blog and resource hub for computer vision tutorials.
 - [Kaggle: Computer Vision Datasets](https://www.kaggle.com/datasets?tags=13212-computer-vision) - A collection of computer vision datasets on Kaggle.
+- [Awesome Tennis AI](https://github.com/Spherely/awesome-tennis-ai) - Source-verified registry of sports ball tracking models (TrackNet, WASB-SBDT), court homography pipelines, open datasets (THETIS, F3Set), and landmark papers.
 
 ## Books
 
