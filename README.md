@@ -44,6 +44,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [VGG Image Annotator (VIA)](https://www.robots.ox.ac.uk/~vgg/software/via/) - A lightweight tool for manual image annotation.
 - [DeepFaceLab](https://github.com/iperov/DeepFaceLab) - A tool for creating deepfakes using face swapping.
 - [ImageAI](https://github.com/OlafenwaMoses/ImageAI) - A Python library built to empower developers to build applications using deep learning for computer vision.
+- [CamTestKit Calibration Pattern Generator](https://camtestkit.com/test-patterns/checkerboard-calibration/) - Browser-local generator for 1:1 millimeter Checkerboard, ChArUco, and AprilTag/ArUco PDF/SVG calibration targets with OpenCV snippets.
 
 ## Object Detection
 
